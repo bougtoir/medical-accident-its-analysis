@@ -1,0 +1,4 @@
+Litigation rates and workforce supply in 12 Japanese specialties, 2008-2024
+Exposure scaled to specialty size; measured biennial census waves only
+Physician-supply effect bounded within ±1% biennial change (TOST)
+Equivalence bounds help planners rank candidate workforce determinants
